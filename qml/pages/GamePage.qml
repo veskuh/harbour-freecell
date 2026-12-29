@@ -923,7 +923,7 @@ Page {
 
                 Rectangle {
                     anchors.centerIn: parent
-                    width: Math.min(parent.width - 48, 520)
+                    width: Math.min(parent.width - 48, 560)
                     height: winColumn.implicitHeight + 56
                     radius: 16
                     color: "#EE0F3D24"
@@ -934,7 +934,7 @@ Page {
                         id: winColumn
                         anchors.centerIn: parent
                         width: parent.width - 40
-                        spacing: 16
+                        spacing: 20
 
                         Text {
                             anchors.horizontalCenter: parent.horizontalCenter
@@ -956,13 +956,18 @@ Page {
 
                         Row {
                             anchors.horizontalCenter: parent.horizontalCenter
+                            width: winColumn.width
                             spacing: 16
 
                             Button {
+                                width: Math.floor((parent.width - parent.spacing) / 2)
+                                preferredWidth: width
                                 text: "Next Deal"
                                 onClicked: game.startDeal(game.dealNumber + 1)
                             }
                             Button {
+                                width: Math.floor((parent.width - parent.spacing) / 2)
+                                preferredWidth: width
                                 text: "Random"
                                 onClicked: game.newRandomDeal()
                             }
