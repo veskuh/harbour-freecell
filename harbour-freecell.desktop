@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+Icon=harbour-freecell
+Exec=harbour-freecell
+Name=FreeCell
+
+[X-Sailjail]
+OrganizationName=org.vesku
+ApplicationName=harbour-freecell
+Permissions=

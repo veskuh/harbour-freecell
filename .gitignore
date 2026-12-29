@@ -1,0 +1,14 @@
+# Build artifacts
+RPMS/
+build/
+Makefile
+*.o
+moc_*.cpp
+qrc_*.cpp
+*.pro.user*
+harbour-freecell
+
+# macOS / Editor
+.DS_Store
+*.swp
+*~
