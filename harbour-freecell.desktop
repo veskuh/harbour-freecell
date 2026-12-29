@@ -6,6 +6,6 @@ Exec=harbour-freecell
 Name=FreeCell
 
 [X-Sailjail]
-OrganizationName=org.vesku
+OrganizationName=net.veskuh
 ApplicationName=harbour-freecell
 Permissions=

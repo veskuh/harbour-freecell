@@ -3,7 +3,7 @@ Summary:    Classic FreeCell Solitaire for Sailfish OS
 Version:    0.1
 Release:    1
 License:    MIT
-URL:        https://github.com/vesku/harbour-freecell
+URL:        https://github.com/veskuh/harbour-freecell
 Source0:    %{name}-%{version}.tar.bz2
 Requires:   sailfishsilica-qt5 >= 0.10.9
 BuildRequires:  pkgconfig(sailfishapp) >= 1.0.2
