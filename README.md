@@ -2,6 +2,10 @@
 
 Classic FreeCell solitaire card game for Sailfish OS 5.0 (`aarch64`), written in C++ and Qt Quick / Silica and compliant with Jolla Harbour requirements.
 
+<p align="center">
+  <img src="screenshots/freecell.png" alt="FreeCell on Sailfish OS" width="320" />
+</p>
+
 ## Features
 
 - Classic green felt card table with Portrait and Landscape auto-adapting layouts
